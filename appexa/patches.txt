@@ -4,4 +4,5 @@ appexa.patches.split_department_from_erpnext
 # Read docs to understand patches: https://frappeframework.com/docs/v14/user/en/database-migrations
 
 [post_model_sync]
+appexa.patches.seed_website_design
 # Patches added in this section will be executed after doctypes are migrated
