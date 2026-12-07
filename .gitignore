@@ -56,3 +56,10 @@ jspm_packages/
 
 # Built output from the appexa-frontend repo (see www/site.py)
 appexa/public/frontend/
+
+# Built output from erp/ (see www/erp.py)
+appexa/public/erp/
+erp/node_modules/
+
+# Symlink to the repo-level node_modules that the ERP build resolves through
+appexa/public/node_modules

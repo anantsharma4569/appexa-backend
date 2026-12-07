@@ -1,0 +1,243 @@
+/* Appexa ERP — tokens taken from the approved design canvas.
+   Light and dark are the two themes the design specifies. */
+
+:root {
+  --bg: #f4f6f9;
+  --surf: #ffffff;
+  --surf2: #f8fafc;
+  --line: #e2e8f0;
+  --line2: #cbd5e1;
+  --text: #0f172a;
+  --muted: #475569;
+  --acc: #0f766e;
+  --acc-text: #ffffff;
+  --acc-soft: #e6f4f2;
+  --acc-ink: #0f766e;
+  --amber: #b45309;
+  --amber-soft: #fff7e6;
+  --green: #15803d;
+  --green-soft: #ecfdf3;
+  --red: #b91c1c;
+  --red-soft: #fef2f2;
+  --gray: #334155;
+  --gray-soft: #f1f5f9;
+  --kbd: #f1f5f9;
+  --hover: #f1f5f9;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0b1220;
+  --surf: #111a2b;
+  --surf2: #16213a;
+  --line: #24324a;
+  --line2: #33435f;
+  --text: #e6ebf2;
+  --muted: #a3aec2;
+  --acc: #2dd4bf;
+  --acc-text: #04201c;
+  --acc-soft: #0f302c;
+  --acc-ink: #5eead4;
+  --amber: #fbbf24;
+  --amber-soft: #3a2a0f;
+  --green: #4ade80;
+  --green-soft: #0f2e1e;
+  --red: #f87171;
+  --red-soft: #3a1515;
+  --gray: #cbd5e1;
+  --gray-soft: #1c2942;
+  --kbd: #1c2942;
+  --hover: #16213a;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+}
+a {
+  color: var(--acc-ink);
+}
+:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- controls ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--surf);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn:hover:not(:disabled) {
+  background: var(--hover);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--acc);
+  border-color: var(--acc);
+  color: var(--acc-text);
+  font-weight: 600;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--acc);
+  filter: brightness(1.08);
+}
+.btn-lg {
+  height: 44px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+.kbd {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--kbd);
+  border: 1px solid var(--line2);
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.input {
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  background: var(--surf);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.input:focus {
+  outline: none;
+  border-color: var(--acc);
+  box-shadow: 0 0 0 3px var(--acc-soft);
+}
+
+/* ---------- surfaces ---------- */
+.card {
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.pill-green {
+  background: var(--green-soft);
+  color: var(--green);
+}
+.pill-amber {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+.pill-red {
+  background: var(--red-soft);
+  color: var(--red);
+}
+.pill-gray {
+  background: var(--gray-soft);
+  color: var(--gray);
+}
+
+/* ---------- data table ---------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.table th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--surf);
+  z-index: 1;
+}
+.table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+.table tbody tr {
+  cursor: pointer;
+}
+.table tbody tr:hover {
+  background: var(--hover);
+}
+.table tbody tr[aria-selected='true'] {
+  background: var(--acc-soft);
+  box-shadow: inset 3px 0 0 var(--acc);
+}
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--muted);
+}
+.empty {
+  padding: 48px 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.scroll {
+  overflow: auto;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "appexa",
+  "private": true,
+  "description": "Build hook for the Appexa ERP frontend. bench build runs this.",
+  "scripts": {
+    "build": "cd erp && vite build",
+    "dev": "cd erp && vite"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  }
+}

@@ -99,6 +99,7 @@ app_license = "mit"
 # under /site so a deep link or a refresh still reaches the app.
 website_route_rules = [
 	{"from_route": "/site/<path:app_path>", "to_route": "site"},
+	{"from_route": "/erp/<path:app_path>", "to_route": "erp"},
 ]
 
 # Installation

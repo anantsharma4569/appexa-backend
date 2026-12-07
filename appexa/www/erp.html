@@ -1,0 +1,39 @@
+{#
+	Shell for the Appexa ERP app. Deliberately does not extend base.html: the
+	app is full-screen with its own sidebar and top bar, and the Frappe website
+	chrome would sit on top of it.
+#}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Appexa ERP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+{%- for path in frontend_css %}
+<link rel="stylesheet" href="{{ path }}">
+{%- endfor %}
+</head>
+<body>
+<div id="app"></div>
+{#- Writes go through Frappe as a real user, so every one needs this token. -#}
+<script>
+window.csrf_token = "{{ csrf_token }}";
+window.erp_user = "{{ session_user }}";
+window.erp_access = "{{ access }}";
+</script>
+{%- for path in frontend_js %}
+<script type="module" src="{{ path }}"></script>
+{%- endfor %}
+{%- if not frontend_js %}
+<div style="padding:3rem 1.5rem;font-family:system-ui,sans-serif;max-width:40rem;margin:0 auto">
+	<h1 style="font-size:1.3rem">The ERP has not been built yet</h1>
+	<p>From the bench directory:</p>
+	<pre style="background:#f4f6f5;padding:.8rem;border-radius:6px;overflow:auto">bench build --app appexa</pre>
+</div>
+{%- endif %}
+</body>
+</html>
