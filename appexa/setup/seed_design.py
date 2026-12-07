@@ -1,6 +1,10 @@
 """Seed the content behind the website design: the injectables catalogue, the
 copy for each home-page section, and the repeated items under them.
 
+seed_content fills the copy and lists on a site that already has its own
+products, FAQs and testimonials (that is what the migrate patch runs);
+seed_design adds the catalogue and the design's FAQs for a fresh install.
+
 Everything here is editable from the desk afterwards, so this only fills what
 is missing: a field you have edited is never overwritten, and a list that
 already has records is left alone.
@@ -359,9 +363,17 @@ def _seed_voice():
 			_insert({"doctype": "WhatsApp Topic", "topic_label": label, "message_template": message, "published": 1, "display_order": 50 + i})
 
 
-def seed_design():
-	_seed_catalogue()
+def seed_content():
+	"""The section copy and the lists under it — nothing about products, FAQs or
+	testimonials, which an existing site already has its own of."""
 	_seed_copy()
 	_seed_lists()
+	frappe.db.commit()
+
+
+def seed_design():
+	"""Everything, for a fresh site: the injectables catalogue and design FAQs too."""
+	_seed_catalogue()
+	seed_content()
 	_seed_voice()
 	frappe.db.commit()
