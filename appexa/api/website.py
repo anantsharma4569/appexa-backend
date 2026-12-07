@@ -78,16 +78,30 @@ def get_products(category=None):
 
 @frappe.whitelist(allow_guest=True)
 def get_team():
+	"""Published members grouped by department.
+
+	A member is listed even if its department record is missing or unpublished
+	in the roster; it is then grouped under the department name it carries,
+	rather than dropping off the page.
+	"""
 	departments = frappe.get_all("Appexa Department", fields=["name", "department_name"], order_by=ORDER_BY)
 	members = _published(
 		"Team Member",
 		["name", "member_name", "designation", "department", "location", "photo"],
 	)
+
+	labels = {d.name: d.department_name for d in departments}
+	order = [d.name for d in departments]
+	for member in members:
+		if member.department not in labels:
+			labels[member.department] = member.department or "Team"
+			order.append(member.department)
+
 	grouped = []
-	for department in departments:
-		people = [m for m in members if m.department == department.name]
+	for key in dict.fromkeys(order):
+		people = [m for m in members if m.department == key]
 		if people:
-			grouped.append({"department": department.department_name, "members": people})
+			grouped.append({"department": labels[key], "members": people})
 	return grouped
 
 
