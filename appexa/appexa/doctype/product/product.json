@@ -13,6 +13,7 @@
   "composition",
   "dosage_form",
   "pack_size",
+  "mrp",
   "tag",
   "image",
   "published",
@@ -56,6 +57,12 @@
    "label": "Pack Size"
   },
   {
+   "description": "Maximum retail price in rupees, e.g. 129 \u2014 or the word Upcoming",
+   "fieldname": "mrp",
+   "fieldtype": "Data",
+   "label": "MRP"
+  },
+  {
    "description": "Optional badge shown on the card, e.g. New",
    "fieldname": "tag",
    "fieldtype": "Data",
@@ -97,18 +104,6 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
-   "share": 1,
-   "write": 1
-  },
-  {
-   "create": 1,
-   "delete": 1,
-   "email": 1,
-   "export": 1,
-   "print": 1,
-   "read": 1,
-   "report": 1,
-   "role": "Guest",
    "share": 1,
    "write": 1
   }

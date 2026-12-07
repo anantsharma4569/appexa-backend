@@ -59,7 +59,7 @@ DOCTYPES = [
 		],
 	},
 	{
-		"name": "Department",
+		"name": "Appexa Department",
 		"autoname": "field:department_name",
 		"title_field": "department_name",
 		"public": True,
@@ -76,7 +76,7 @@ DOCTYPES = [
 		"fields": [
 			f("member_name", "Name", in_list_view=1, description="Leave blank to show the role only"),
 			f("designation", "Designation", reqd=1, in_list_view=1),
-			f("department", "Department", "Link", options="Department", reqd=1, in_list_view=1, in_standard_filter=1),
+			f("department", "Department", "Link", options="Appexa Department", reqd=1, in_list_view=1, in_standard_filter=1),
 			f("location", "Location", in_list_view=1),
 			f("photo", "Photo", "Attach Image"),
 			PUBLISHED,

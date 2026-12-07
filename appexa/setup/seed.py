@@ -7,6 +7,8 @@ Run with: bench --site <site> execute appexa.setup.seed.seed_all
 
 import frappe
 
+from appexa.setup.seed_design import seed_design
+
 CATEGORIES = [
 	("Tablets", "tablets"),
 	("Capsules", "capsules"),
@@ -346,25 +348,8 @@ def _insert(doc):
 
 
 def seed_all():
-	for i, (name, slug) in enumerate(CATEGORIES):
-		_insert({"doctype": "Product Category", "category_name": name, "slug": slug, "display_order": i})
-
-	for i, (cat, brand, comp, form, pack) in enumerate(PRODUCTS):
-		_insert(
-			{
-				"doctype": "Product",
-				"brand": brand,
-				"category": CAT[cat],
-				"composition": comp,
-				"dosage_form": form,
-				"pack_size": pack,
-				"published": 1,
-				"display_order": i,
-			}
-		)
-
 	for i, name in enumerate(DEPARTMENTS):
-		_insert({"doctype": "Department", "department_name": name, "display_order": i})
+		_insert({"doctype": "Appexa Department", "department_name": name, "display_order": i})
 
 	for i, (dept, role, loc) in enumerate(TEAM):
 		_insert(
@@ -410,29 +395,6 @@ def seed_all():
 			}
 		)
 
-	for i, (author, role, quote) in enumerate(TESTIMONIALS):
-		_insert(
-			{
-				"doctype": "Testimonial",
-				"author": author,
-				"author_role": role,
-				"quote": quote,
-				"published": 1,
-				"display_order": i,
-			}
-		)
-
-	for i, (question, answer) in enumerate(FAQS):
-		_insert(
-			{
-				"doctype": "FAQ Item",
-				"question": question,
-				"answer": answer,
-				"published": 1,
-				"display_order": i,
-			}
-		)
-
 	for i, (label, template) in enumerate(WHATSAPP_TOPICS):
 		_insert(
 			{
@@ -452,3 +414,5 @@ def seed_all():
 
 	frappe.db.commit()
 	print("seeded")
+
+	seed_design()

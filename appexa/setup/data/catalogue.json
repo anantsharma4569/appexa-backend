@@ -1,0 +1,1463 @@
+{
+ "categories": [
+  {
+   "id": "antibiotic",
+   "name": "Antibiotics & anti-infectives"
+  },
+  {
+   "id": "critical",
+   "name": "Emergency & critical care"
+  },
+  {
+   "id": "cardiac",
+   "name": "Cardiac & vascular"
+  },
+  {
+   "id": "anaesthesia",
+   "name": "Anaesthesia & muscle relaxants"
+  },
+  {
+   "id": "vitamin",
+   "name": "Vitamins, haematinics & nutrition"
+  },
+  {
+   "id": "gastro",
+   "name": "Gastro & antiemetics"
+  },
+  {
+   "id": "neuro",
+   "name": "Neuro & CNS"
+  },
+  {
+   "id": "gynae",
+   "name": "Gynaecology & hormones"
+  },
+  {
+   "id": "analgesic",
+   "name": "Analgesics & anti-inflammatory"
+  },
+  {
+   "id": "resp",
+   "name": "Respiratory"
+  },
+  {
+   "id": "antiallergic",
+   "name": "Anti-allergic"
+  }
+ ],
+ "products": [
+  {
+   "c": "antibiotic",
+   "b": "Acetexa-2ml",
+   "m": "Acetylcysteine 2ml Inj",
+   "p": "2ml Amp Single Tray Pack",
+   "r": "50.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Acetexa-5ml",
+   "m": "Acetylcysteine 5ml Inj",
+   "p": "5ml Amp Single Tray Pack",
+   "r": "129"
+  },
+  {
+   "c": "cardiac",
+   "b": "Adenopexa-6mg",
+   "m": "Adenosine 6mg/2ml Inj",
+   "p": "2ml Amp",
+   "r": "203"
+  },
+  {
+   "c": "critical",
+   "b": "Adrate-1mg",
+   "m": "Adrenaline Bitartrate 1mg/1ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "13.25"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Amikexa-500mg",
+   "m": "Amikacin Sulphate 500mg/2ml Inj",
+   "p": "10x5x2ml Amp (Blister Pack)",
+   "r": "111"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Amikexa-250mg",
+   "m": "Amikacin Sulphate 250mg/2ml Inj",
+   "p": "10x5x2ml Amp (Blister Pack)",
+   "r": "49.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Amikexa-100mg",
+   "m": "Amikacin Sulphate 100mg/2ml Inj",
+   "p": "10x5x2ml Amp (Blister Pack)",
+   "r": "38.5"
+  },
+  {
+   "c": "resp",
+   "b": "Aminoxa-25mg",
+   "m": "Aminophylline 25mg/ml Inj",
+   "p": "5X10ml Amp Tray Pack",
+   "r": "44"
+  },
+  {
+   "c": "cardiac",
+   "b": "Aminoxa-150mg",
+   "m": "Amiodarone 150mg/3ml Inj",
+   "p": "5X3ml Amp Tray Pack",
+   "r": "68"
+  },
+  {
+   "c": "vitamin",
+   "b": "Apiron-FC 1gm",
+   "m": "Ferric Carboxymaltose 1000mg/20ml Inj",
+   "p": "20ml Vial",
+   "r": "7555"
+  },
+  {
+   "c": "vitamin",
+   "b": "Apiron-FC 500mg",
+   "m": "Ferric Carboxymaltose 500mg/10ml Inj",
+   "p": "10ml vial",
+   "r": "4555"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appcillin-Cv-1.2gm",
+   "m": "Amoxycillin & Potassium Clavulanate 1.2gm Inj",
+   "p": "10ml vial+wfi",
+   "r": "154"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appcillin-SB-1.5gm",
+   "m": "Ampicillin 1000mg & Sulbactum 500mg Inj",
+   "p": "20ml vial+wfi",
+   "r": "207"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appclovir-250mg",
+   "m": "Aciclovir 250mg Inj",
+   "p": "10ml vial+wfi+Tray",
+   "r": "473.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appclovir-500mg",
+   "m": "Aciclovir 500mg Inj",
+   "p": "10ml vial+wfi+Tray",
+   "r": "583"
+  },
+  {
+   "c": "gynae",
+   "b": "Appexa-HCG",
+   "m": "Human Chorionic Gonadotrophin 5000IU Inj",
+   "p": "vial with s.chloride+insert pack",
+   "r": "438"
+  },
+  {
+   "c": "vitamin",
+   "b": "Appexvit Forte",
+   "m": "Methylcobalamin 2500mg, Pyridoxine Hydrochloride 100mg & Nicotinamide 100mg Inj",
+   "p": "1x2ml Dispo Pack",
+   "r": "192.9"
+  },
+  {
+   "c": "vitamin",
+   "b": "Appexvit Inj",
+   "m": "Methylcobalamin 1500mg, Pyridoxine Hydrochloride 100mg & Nicotinamide 100mg Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "64.45"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appzolid-100ml",
+   "m": "Linezolid 200mg/100ml",
+   "p": "100ml Infusion",
+   "r": "320"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Appzolid-300ml",
+   "m": "Linezolid 600mg/300ml",
+   "p": "300ml Infusion",
+   "r": "699"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Arteexa-120mg",
+   "i": "photos/arteexa-120mg.webp",
+   "m": "Artesunate 120mg Inj",
+   "p": "10ml vial+S.Chloride+S.Bicarbonate+Tray",
+   "r": "469"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Arteexa-60mg",
+   "m": "Artesunate 60mg Inj",
+   "p": "10ml vial+S.Chloride+S.Bicarbonate+Tray",
+   "r": "254"
+  },
+  {
+   "c": "vitamin",
+   "b": "Ascorexa-1500mg",
+   "m": "Ascorbic Acid 1500mg/6ml Inj",
+   "p": "Single vial Single Tray Pack",
+   "r": "387"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Atraexa-5 ml",
+   "m": "Atracurium Besylate 10mg, Benzyl Alcohol 0.9% (50mg/5ml) Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "93"
+  },
+  {
+   "c": "critical",
+   "b": "Atropexa-0.6mg",
+   "i": "photos/atropexa-0-6mg.webp",
+   "m": "Atropine Sulphate 0.6mg/ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "4.99"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Atrylate-2.5 ml",
+   "m": "Atracurium Besylate 25mg/2.5ml Inj",
+   "p": "5X2.5ml Amp Tray Pack",
+   "r": "46.2"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Azipexa-500mg",
+   "m": "Azithromycin 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "229"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Aztrenik-1000mg",
+   "m": "Aztreonam 1000mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "223"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Aztrenik-500mg",
+   "m": "Aztreonam 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "883"
+  },
+  {
+   "c": "critical",
+   "b": "Betaman Inj",
+   "m": "Betamethasone Sodium Phosphate Inj",
+   "p": "10x5x1ml Amp (Blister Pack)",
+   "r": "5.2"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Bupivexa-20ml",
+   "i": "photos/bupivexa-20ml.webp",
+   "m": "Bupivacaine Hydrochloride 20ml/100mg Inj",
+   "p": "20ml vial",
+   "r": "96.3"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Bupivexa-4ml",
+   "m": "Bupivacaine Hydrochloride 5mg Dextrose 80mg Inj",
+   "p": "5x4ml Amp Tray Pack",
+   "r": "31.5"
+  },
+  {
+   "c": "analgesic",
+   "b": "Butorpexa-1ml",
+   "m": "Butorphanol Tartrate 2mg Sodium Chloride 6.4mg Inj",
+   "p": "5X1ml Amp Tray Pack",
+   "r": "78.7"
+  },
+  {
+   "c": "critical",
+   "b": "Caffexa-1ml Inj",
+   "m": "Caffeine Citrate 20mg/ml Inj 1ml",
+   "p": "2ml Vial in Monocarton",
+   "r": "277"
+  },
+  {
+   "c": "critical",
+   "b": "Caffexa-2ml Inj",
+   "m": "Caffeine Citrate 20mg/ml Inj 2ml",
+   "p": "2ml Vial in Monocarton",
+   "r": "556.3"
+  },
+  {
+   "c": "critical",
+   "b": "Caffexa-3ml Inj",
+   "m": "Caffeine Citrate 20mg/ml Inj 3ml",
+   "p": "5ml Vial in Monocarton",
+   "r": "833"
+  },
+  {
+   "c": "vitamin",
+   "b": "Calci-G Inj",
+   "m": "Calcium Gluconate and Calcium Lactobionate Inj",
+   "p": "5X10ml Amp (Blister Pack)",
+   "r": "147"
+  },
+  {
+   "c": "gynae",
+   "b": "Carbexa-250mg",
+   "i": "photos/carbexa-250mg.webp",
+   "m": "Carboprost Tromethamine 250mcg/ml Inj",
+   "p": "Vial in Monocarton",
+   "r": "309"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Caspexa-50mg",
+   "m": "Caspofungin Acetate 50mg Inj",
+   "p": "10ml vial+Tray With Cover",
+   "r": "11799"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefexa-1gm",
+   "m": "Cefepime 1gm Inj",
+   "p": "20ml vial+wfi",
+   "r": "288"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefexa-SB 1.5gm",
+   "m": "Cefepime 1gm + Sulbactam 500mg Inj",
+   "p": "20ml vial+wfi",
+   "r": "736.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefexa-T 1.125gm",
+   "m": "Cefepime 1gm + Tazobactam 125mg Inj",
+   "p": "20ml vial+wfi",
+   "r": "975"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefopexa-1gm",
+   "m": "Cefoperazone 1gm Inj",
+   "p": "20ml vial+wfi",
+   "r": "508"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefopexa-SB 1.5gm",
+   "i": "photos/cefopexa-sb-1-5gm.webp",
+   "m": "Cefoperazone 1gm + Sulbactam 500mg Inj",
+   "p": "20ml vial+wfi",
+   "r": "568"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefopexa-SB 1gm",
+   "m": "Cefoperazone 500mg + Sulbactam 500mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "223"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefopexa-T 1.125gm",
+   "m": "Cefoperazone 1gm + Tazobactum 125mg Inj",
+   "p": "20ml vial+wfi",
+   "r": "509"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefotexa-1gm",
+   "m": "Cefotaxime 1000mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "42.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftazone-1gm",
+   "m": "Ceftazidime 1gm Inj",
+   "p": "20ml vial+wfi",
+   "r": "251"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftazone-A 2.5gm",
+   "m": "Ceftazidime 2g & Avibactam 500mg Inj",
+   "p": "30ml vial+wfi+Tray",
+   "r": "6045"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftizone-1gm",
+   "m": "Ceftizoxime 1000mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "7555"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftree-1Gm",
+   "m": "Ceftriaxone 1gm",
+   "p": "10ml Vial + wfi",
+   "r": "63.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftree-500mg",
+   "m": "Ceftriaxone 500mg",
+   "p": "10ml Vial + wfi",
+   "r": "42.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftree-SB 1.5gm",
+   "i": "photos/ceftree-sb-1-5gm.webp",
+   "m": "Ceftriaxone 1gm + Sulbactam 500mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "196"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ceftree-T 1.125gm",
+   "m": "Ceftriaxone 1gm + Tazobactam 125mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "187"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefurexa-1.5gm",
+   "m": "Cefuroxime Sodium 1.5gm Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "377"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefurexa-750mg",
+   "m": "Cefuroxime Sodium 750mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "289"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Cefurexa-SB 1.5gm",
+   "m": "Cefuroxime 1gm + Sulbactam 500mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "745"
+  },
+  {
+   "c": "neuro",
+   "b": "Cerexa-60mg",
+   "m": "Cerebroprotein Hydrolysate 60mg Inj",
+   "p": "Tubular vial+Tray",
+   "r": "1489"
+  },
+  {
+   "c": "vitamin",
+   "b": "Cholexa-6L",
+   "m": "Cholecalciferol (600000 I.U.) 15mg/ml Inj",
+   "p": "5X1ml Amp Tray Pack",
+   "r": "71.5"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Cisatrap-10ml",
+   "m": "Cisatracurium 2mg/ml Inj 10ml Vial",
+   "p": "10ml Vial",
+   "r": "Upcoming"
+  },
+  {
+   "c": "neuro",
+   "b": "Citiexa-1gm",
+   "m": "Citicoline 1000mg/4ml Inj",
+   "p": "5ml Amp Tray Pack",
+   "r": "427.9"
+  },
+  {
+   "c": "neuro",
+   "b": "Citiexa-500mg",
+   "m": "Citicoline 500mg/2ml Inj",
+   "p": "2ml Amp Tray Pack",
+   "r": "387.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Claritexa-500mg",
+   "m": "Clarithromycin 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "1547.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Clinexa-300mg",
+   "i": "photos/clinexa-300mg.webp",
+   "m": "Clindamycin 300mg/2ml Inj",
+   "p": "2ml Amp Tray Pack",
+   "r": "126.6"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Clinexa-600mg",
+   "m": "Clindamycin 600mg/4ml Inj",
+   "p": "5ml Amp Tray Pack",
+   "r": "252.7"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Coliexa-1MIU",
+   "m": "Colistimethate 1MIU Inj",
+   "p": "Tubular vial+Tray",
+   "r": "1893.5"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Coliexa-2MIU",
+   "m": "Colistimethate 2MIU Inj",
+   "p": "Tubular vial+Tray",
+   "r": "2687"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Coliexa-3MIU",
+   "m": "Colistimethate 3MIU Inj",
+   "p": "Tubular vial+Tray",
+   "r": "3492"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Coliexa-5MIU",
+   "m": "Colistimethate 4.5MIU Inj",
+   "p": "Tubular vial+Tray",
+   "r": "5187"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Co-Texa-5ml",
+   "m": "Co-Trimoxazole 5ml Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "176.5"
+  },
+  {
+   "c": "critical",
+   "b": "Dexaman Inj",
+   "m": "Dexamethasone Sodium Inj",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "11.25"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Dexmid-0.5 ml",
+   "m": "Dexmedetomidine 50mcg/ml Inj",
+   "p": "0.5ml Amp Tray Pack",
+   "r": "516.8"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Dexmid-1ml",
+   "m": "Dexmedetomidine 100mcg/ml Inj",
+   "p": "1ml Amp Tray Pack",
+   "r": "767"
+  },
+  {
+   "c": "analgesic",
+   "b": "Dicloxa-3ml",
+   "m": "Diclofenac Sodium 75mg/ml Inj",
+   "p": "10X3ml Amp Tray Pack",
+   "r": "28.85"
+  },
+  {
+   "c": "analgesic",
+   "b": "Dicloxa-Spas",
+   "m": "Diclofenac Sodium & Dicyclomine Hydrochloride 2ml Inj",
+   "p": "10x2ml Tray",
+   "r": "41.85"
+  },
+  {
+   "c": "cardiac",
+   "b": "Dobutexa",
+   "m": "Dobutamine 250mg/5ml Inj",
+   "p": "5X5ml Blister",
+   "r": "50.25"
+  },
+  {
+   "c": "cardiac",
+   "b": "Dopaman",
+   "m": "Dopamine 200mg/5ml Inj",
+   "p": "5X5ml Blister",
+   "r": "24.97"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Doripexa",
+   "m": "Doripenem 500mg Inj",
+   "p": "vial + Tray",
+   "r": "45.67"
+  },
+  {
+   "c": "resp",
+   "b": "Doxoff",
+   "m": "Doxofylline 10mg/ml Inj",
+   "p": "5X10ml Amp Tray Pack",
+   "r": "108.2"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Doxylin",
+   "i": "photos/doxylin.webp",
+   "m": "Doxycycline 100mg Inj",
+   "p": "10ml vial+wfi+Tray",
+   "r": "558"
+  },
+  {
+   "c": "gastro",
+   "b": "Drotexa-2ml",
+   "m": "Drotaverine 40mg/2ml Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "38.7"
+  },
+  {
+   "c": "critical",
+   "b": "D-tate Inj",
+   "m": "Disodium Edetate 37.5mg/ml Inj",
+   "p": "1ml Amp",
+   "r": "492.3"
+  },
+  {
+   "c": "cardiac",
+   "b": "Enopexa-0.4ml",
+   "m": "Enoxaparin Sodium Injection 40mg",
+   "p": "0.4ml Prefilled Syringe Pack",
+   "r": "467.3"
+  },
+  {
+   "c": "cardiac",
+   "b": "Enopexa-0.6ml",
+   "m": "Enoxaparin Sodium Injection 60mg",
+   "p": "0.6ml Prefilled Syringe Pack",
+   "r": "699"
+  },
+  {
+   "c": "cardiac",
+   "b": "Esmonik",
+   "m": "Esmolol 10mg/ml Inj",
+   "p": "10ml Vial",
+   "r": "290"
+  },
+  {
+   "c": "gastro",
+   "b": "Esom-40mg",
+   "m": "Esomeprazole 40mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "245"
+  },
+  {
+   "c": "critical",
+   "b": "Etamsylate-Inj",
+   "m": "Etamsylate 125mg/1ml 2ml",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "56"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Etomexa inj",
+   "m": "Etomidate 2mg/ml Inj",
+   "p": "10ml Vial",
+   "r": "1147"
+  },
+  {
+   "c": "resp",
+   "b": "Etopexa-T 2ml",
+   "m": "Etophylline & Thiophylline 2ml Inj",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "12.75"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Fluconik-IV",
+   "m": "Fluconazole 200mg/100ml",
+   "p": "100ml Infusion",
+   "r": "99"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Fosfexa-4gm",
+   "m": "Fosfomycin 4gm Inj",
+   "p": "50ml Tray Pack",
+   "r": "5091"
+  },
+  {
+   "c": "cardiac",
+   "b": "Frunik-2ml",
+   "m": "Frusemide 2ml Inj",
+   "p": "10x2ml Amp",
+   "r": "6.65"
+  },
+  {
+   "c": "cardiac",
+   "b": "Frunik-4ml",
+   "m": "Furosemide 10mg/ml Inj",
+   "p": "5x4ml Amp",
+   "r": "13.3"
+  },
+  {
+   "c": "vitamin",
+   "b": "Glutanyl",
+   "m": "L-Alanyl-L-Glutamine Solution For 50ml",
+   "p": "50ml vial",
+   "r": "1790"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Glycopexa-1ml",
+   "m": "Glycopyrrolate 0.2mg/1ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "15.99"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Glyconik-NM",
+   "m": "Glycopyrrolate 0.5mg & Neostigmine Methylsulphate 2.5mg Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "124"
+  },
+  {
+   "c": "gastro",
+   "b": "Granik inj",
+   "m": "Granisetron 1mg/ml Inj",
+   "p": "3ml vial",
+   "r": "97.3"
+  },
+  {
+   "c": "neuro",
+   "b": "Halopexa",
+   "m": "Haloperidol 5mg/ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "7.2"
+  },
+  {
+   "c": "cardiac",
+   "b": "Hepanik-25000 IU",
+   "m": "Heparin 5000IU/ml Inj",
+   "p": "5ml vial",
+   "r": "331.3"
+  },
+  {
+   "c": "cardiac",
+   "b": "Hepanik-5000 IU",
+   "m": "Heparin 1000IU/ml Inj",
+   "p": "5ml vial",
+   "r": "117.5"
+  },
+  {
+   "c": "critical",
+   "b": "Hydronik",
+   "m": "Hydrocortisone 100mg Inj",
+   "p": "5ml vial",
+   "r": "46.8"
+  },
+  {
+   "c": "gynae",
+   "b": "Hydropro",
+   "m": "Hydroxyprogesterone Caproate 250mg/ml Inj",
+   "p": "1x2ml Dispo Pack",
+   "r": "328"
+  },
+  {
+   "c": "gastro",
+   "b": "Hyopexa",
+   "m": "Hyoscine Butylbromide 20mg/ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "12.26"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Imipexa",
+   "m": "Imipenem 500mg + Cilastatin 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "1899"
+  },
+  {
+   "c": "vitamin",
+   "b": "Iromalt",
+   "m": "Iron Isomaltoside 100mg/ml Inj",
+   "p": "5ml Vial",
+   "r": "4190"
+  },
+  {
+   "c": "vitamin",
+   "b": "Ironexa",
+   "m": "Iron Sucrose Inj",
+   "p": "5ml Amp Tray Pack",
+   "r": "319"
+  },
+  {
+   "c": "gynae",
+   "b": "Isopexa",
+   "m": "Isoxsuprine Hydrochloride Inj",
+   "p": "10x2ml Amp",
+   "r": "53"
+  },
+  {
+   "c": "analgesic",
+   "b": "Ketopexa",
+   "m": "Ketorolac Tromethamine Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "35.75"
+  },
+  {
+   "c": "cardiac",
+   "b": "Labeexa-4ml",
+   "i": "photos/labeexa-4ml.webp",
+   "m": "Labetalol 20mg/4ml Inj",
+   "p": "4ml Amp Tray",
+   "r": "219.35"
+  },
+  {
+   "c": "neuro",
+   "b": "Levetrexa",
+   "m": "Levetiracetam 5ml Inj",
+   "p": "5ml vial",
+   "r": "125"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Levopexa Iv",
+   "m": "Levofloxacin 500mg/100ml",
+   "p": "100ml Infusion",
+   "r": "187"
+  },
+  {
+   "c": "vitamin",
+   "b": "Levopexa-5ml",
+   "m": "Levocarnitine 5ml Inj",
+   "p": "5ml Amp Tray",
+   "r": "245"
+  },
+  {
+   "c": "gastro",
+   "b": "Levospexa",
+   "m": "Levosulpiride 12.5mg/ml Inj",
+   "p": "5X2ml Tray Pack",
+   "r": "76"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Lignoxa-2%",
+   "m": "Lignocaine HCl 2% without Adrenaline (1 isto 80000) 30ml Inj",
+   "p": "30ml Vial",
+   "r": "38.8"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Lignoxa-A 30ml",
+   "m": "Lignocaine HCl 2% with Adrenaline (1 isto 80000) 30ml Inj",
+   "p": "30ml Vial",
+   "r": "35.8"
+  },
+  {
+   "c": "gastro",
+   "b": "L-Ornate-10ml",
+   "m": "L-Ornithine L-Aspartate 5gm/10ml Inj",
+   "p": "10ml Amp+Tray",
+   "r": "446"
+  },
+  {
+   "c": "critical",
+   "b": "Magnexa-2ml",
+   "m": "Magnesium Sulphate 1gm/2ml Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "10.79"
+  },
+  {
+   "c": "critical",
+   "b": "Mannitexa-G",
+   "m": "Mannitol & Glycerine 100ml",
+   "p": "100ml Infusion",
+   "r": "299"
+  },
+  {
+   "c": "vitamin",
+   "b": "Menapexa-1ml",
+   "m": "Menadione Sodium Bisulphite 10mg/1ml Inj",
+   "p": "10X1ml Tray Pack",
+   "r": "36"
+  },
+  {
+   "c": "cardiac",
+   "b": "Mephexa",
+   "m": "Mephentermine Sulphate 30mg/ml Inj",
+   "p": "10ml vial",
+   "r": "317"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-125mg",
+   "m": "Meropenem 125mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "346"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-1gm",
+   "m": "Meropenem 1000mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "1063"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-250mg",
+   "m": "Meropenem 250mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "647"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-500mg",
+   "m": "Meropenem 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "799"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-SB 1.5gm",
+   "m": "Meropenem 1gm + Sulbactam 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "4192"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Meropexa-T 1.125gm",
+   "m": "Meropenem 1gm + Tazobactum 125mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "3726"
+  },
+  {
+   "c": "gastro",
+   "b": "Metocloxa-2ml",
+   "m": "Metoclopramide 10mg/2ml Inj",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "5.94"
+  },
+  {
+   "c": "cardiac",
+   "b": "Metopexa-1ml",
+   "m": "Metoprolol Tartrate 1mg/ml Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "18.89"
+  },
+  {
+   "c": "critical",
+   "b": "Metprexa-125mg",
+   "m": "Methylprednisolone Sodium Succinate 125mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "396"
+  },
+  {
+   "c": "critical",
+   "b": "Metprexa-1gm",
+   "m": "Methylprednisolone Sodium Succinate 1gm Inj",
+   "p": "30ml vial+wfi+Tray",
+   "r": "1694"
+  },
+  {
+   "c": "critical",
+   "b": "Metprexa-40mg",
+   "m": "Methylprednisolone Sodium Succinate 40mg Inj",
+   "p": "5ml vial+wfi",
+   "r": "49"
+  },
+  {
+   "c": "critical",
+   "b": "Metprexa-500mg",
+   "m": "Methylprednisolone Sodium Succinate 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "1164"
+  },
+  {
+   "c": "critical",
+   "b": "Metprexa-80mg",
+   "m": "Methylprednisolone Acetate 80mg/2ml Inj",
+   "p": "2ml vial In Mono Carton",
+   "r": "102"
+  },
+  {
+   "c": "cardiac",
+   "b": "Milrexa",
+   "m": "Milrinone Lactate 1mg/ml Inj",
+   "p": "10ml Amp+Tray",
+   "r": "2339"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Minopexa-100mg",
+   "i": "photos/minopexa-100mg.webp",
+   "m": "Minocycline 100mg Inj",
+   "p": "10ml Tubular vial+Tray",
+   "r": "3990"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Moxipexa IV",
+   "m": "Moxifloxacin 100ml",
+   "p": "100ml Infusion",
+   "r": "375"
+  },
+  {
+   "c": "gynae",
+   "b": "Nandexa-25mg",
+   "m": "Nandrolone Decanoate 25mg/ml Inj",
+   "p": "1x1ml Dispo Pack",
+   "r": "256"
+  },
+  {
+   "c": "gynae",
+   "b": "Nandexa-50mg",
+   "m": "Nandrolone Decanoate 50mg/ml Inj",
+   "p": "1x1ml Dispo Pack",
+   "r": "258"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Neopexa-1ml",
+   "m": "Neostigmine Methylsulphate 0.5mg, Pheno 4.5mg Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "5.55"
+  },
+  {
+   "c": "cardiac",
+   "b": "Nitrogexa",
+   "m": "Nitroglycerin 5ml Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "75"
+  },
+  {
+   "c": "cardiac",
+   "b": "Noraexa-2ml",
+   "m": "Nor-adrenaline 2ml Inj",
+   "p": "2X2ml Amp",
+   "r": "44.3"
+  },
+  {
+   "c": "cardiac",
+   "b": "Noraexa-4ml",
+   "m": "Noradrenaline 4ml (2mg/ml) Inj",
+   "p": "1 Ampoule of 4ml",
+   "r": "88.45"
+  },
+  {
+   "c": "vitamin",
+   "b": "Nutrexa-IV",
+   "m": "Nutritive Infusion Of Pure Crystalline Amino Acids 100ml",
+   "p": "100ml Glass Bottle With Hanger",
+   "r": "629.9"
+  },
+  {
+   "c": "gastro",
+   "b": "Octrexa-100mcg",
+   "m": "Octreotide 100mcg Inj",
+   "p": "1ml Amp+Tray",
+   "r": "799"
+  },
+  {
+   "c": "gastro",
+   "b": "Octrexa-50mcg",
+   "m": "Octreotide 50mcg Inj",
+   "p": "1ml Amp+Tray",
+   "r": "387.2"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Oflexa IV",
+   "m": "Ofloxacin 200mg/100ml",
+   "p": "100ml Infusion",
+   "r": "170"
+  },
+  {
+   "c": "gastro",
+   "b": "Omepexa 40mg",
+   "m": "Omeprazole 40mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "56.5"
+  },
+  {
+   "c": "gastro",
+   "b": "Ondexa-2ml",
+   "m": "Ondansetron Injection 2ml",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "13.2"
+  },
+  {
+   "c": "gastro",
+   "b": "Ondexa-4ml",
+   "m": "Ondansetron Injection 2mg/ml Inj",
+   "p": "5x4ml Amp Tray Pack",
+   "r": "26.35"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Ornidexa-Iv",
+   "m": "Ornidazole 500mg/100ml",
+   "p": "100ml Infusion",
+   "r": "162"
+  },
+  {
+   "c": "gynae",
+   "b": "Oxytoxa-1ml",
+   "m": "Oxytocin 5 i.u. Inj",
+   "p": "10x5x1ml Amp (Blister Pack)",
+   "r": "19.9"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Pancurex-2ml",
+   "m": "Pancuronium Bromide 2mg/ml, 2ml Inj",
+   "p": "Upcoming",
+   "r": "Upcoming"
+  },
+  {
+   "c": "gastro",
+   "b": "Pantopexa-40mg",
+   "m": "Pantoprazole 40mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "54.6"
+  },
+  {
+   "c": "analgesic",
+   "b": "Paraxa-150mg inj",
+   "m": "Paracetamol 150mg/ml Inj",
+   "p": "10x5x2ml Amp",
+   "r": "8.84"
+  },
+  {
+   "c": "analgesic",
+   "b": "Paraxa-Iv",
+   "m": "Paracetamol 1000mg/100ml",
+   "p": "100ml Infusion",
+   "r": "577.8"
+  },
+  {
+   "c": "antiallergic",
+   "b": "Phenirax-10ml",
+   "m": "Pheniramine Maleate Inj 10ml",
+   "p": "10ml vial",
+   "r": "22.35"
+  },
+  {
+   "c": "antiallergic",
+   "b": "Phenirax-2ml",
+   "m": "Pheniramine Maleate Inj 2ml",
+   "p": "10X5X2ml Amp (Blister Pack)",
+   "r": "6.1"
+  },
+  {
+   "c": "neuro",
+   "b": "Phenytexa-2ml",
+   "m": "Phenytoin Sodium 50mg/ml Inj",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "12.9"
+  },
+  {
+   "c": "cardiac",
+   "b": "Phenyxa-1ml",
+   "m": "Phenylephrine 10mg/ml Inj",
+   "p": "1ml Amp Catcher Pack",
+   "r": "452.4"
+  },
+  {
+   "c": "vitamin",
+   "b": "Phytopexa-0.5ml",
+   "m": "Phytomenadione 1mg/0.5ml (Vitamin K1) Inj",
+   "p": "10x0.5ml Tray Pack",
+   "r": "36.7"
+  },
+  {
+   "c": "vitamin",
+   "b": "Phytopexa-1ml",
+   "m": "Phytomenadione 10mg/1ml (Vitamin K1) Inj",
+   "p": "10X1ml Tray Pack",
+   "r": "57.3"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Pipexa-T 1.125gm",
+   "m": "Piperacillin 1gm + Tazobactam 125mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "111"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Pipexa-T 2.25gm",
+   "m": "Piperacillin 2gm + Tazobactam 250mg Inj",
+   "p": "20ml vial",
+   "r": "214"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Pipexa-T Forte",
+   "m": "Piperacillin 4gm + Tazobactam 500mg Inj",
+   "p": "30ml vial+wfi+Tray",
+   "r": "447"
+  },
+  {
+   "c": "neuro",
+   "b": "Pirapexa-15ml",
+   "m": "Piracetam 15ml Inj",
+   "p": "4x15ml Amp Tray Pack",
+   "r": "222.65"
+  },
+  {
+   "c": "neuro",
+   "b": "Pirapexa-60ml",
+   "m": "Piracetam 60ml",
+   "p": "60ml vial",
+   "r": "499"
+  },
+  {
+   "c": "analgesic",
+   "b": "Piropexa-2ml",
+   "m": "Piroxicam 40mg/2ml Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "56.78"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Polypexa-500000",
+   "i": "photos/polypexa-500000.webp",
+   "m": "Polymyxin B 500000 Inj",
+   "p": "10ml Tubular vial+Tray",
+   "r": "2535.75"
+  },
+  {
+   "c": "critical",
+   "b": "Potexa-10ml",
+   "m": "Potassium Chloride 1.5g/10ml Inj",
+   "p": "5X10ml Amp Tray Pack",
+   "r": "26.38"
+  },
+  {
+   "c": "critical",
+   "b": "Pralidoxa-20ml",
+   "m": "Pralidoxime Iodide 500mg/20ml Inj",
+   "p": "5x20ml Amp",
+   "r": "295"
+  },
+  {
+   "c": "antiallergic",
+   "b": "Promexa-1ml",
+   "m": "Promethazine Hydrochloride 25mg/ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "16.2"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Propexa Forte",
+   "m": "Propofol 200mg/20ml Inj",
+   "p": "20ml vial",
+   "r": "142.3"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Propexa-10ml",
+   "m": "Propofol 100mg/10ml Inj",
+   "p": "10ml Vial",
+   "r": "72.5"
+  },
+  {
+   "c": "gastro",
+   "b": "Rabepexa-20gm",
+   "m": "Rabeprazole 20mg Inj",
+   "p": "10ml vial+wfi",
+   "r": "449"
+  },
+  {
+   "c": "gastro",
+   "b": "Ranipexa-2ml",
+   "m": "Ranitidine Hydrochloride 50mg/2ml Inj",
+   "p": "10X5X2ml Amp",
+   "r": "5.99"
+  },
+  {
+   "c": "critical",
+   "b": "Sodiexa-10ml",
+   "m": "Sodium Bicarbonate 7.5% w/v Inj",
+   "p": "5X10ml Amp Tray Pack",
+   "r": "11.21"
+  },
+  {
+   "c": "critical",
+   "b": "Sodiexa-25ml",
+   "m": "Sodium Bicarbonate 8.4% w/v Inj",
+   "p": "5x25ml Amp",
+   "r": "36.95"
+  },
+  {
+   "c": "critical",
+   "b": "Sodiexa-IV",
+   "m": "Sodium Bicarbonate 8.4% w/v",
+   "p": "100ml Infusion",
+   "r": "151"
+  },
+  {
+   "c": "critical",
+   "b": "Starthyl Inj",
+   "m": "Hydroxyethyl Starch 6g in Isotonic Sodium Chloride 0.9g Intravenous (6%)",
+   "p": "500ml Infusion",
+   "r": "1067"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Suclonik-2ml",
+   "m": "Succinylcholine Chloride 50mg/ml, 2ml Inj",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "Upcoming"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Teicexa-200mg",
+   "m": "Teicoplanin 200mg Inj",
+   "p": "Tubular vial+Tray",
+   "r": "1546"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Teicexa-400mg",
+   "m": "Teicoplanin 400mg Inj",
+   "p": "Tubular vial+Tray",
+   "r": "3294"
+  },
+  {
+   "c": "critical",
+   "b": "Terlipexa-10ml",
+   "m": "Terlipressin 10ml Inj",
+   "p": "10ml Amp+Tray",
+   "r": "2596"
+  },
+  {
+   "c": "vitamin",
+   "b": "Thiapexa-2ml",
+   "m": "Thiamine 2ml Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "50.25"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Thiopexa-500mg",
+   "m": "Thiopentone 500mg Inj",
+   "p": "10ml Vial",
+   "r": "51"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Tigeexa-50mg",
+   "m": "Tigecycline 50mg Inj",
+   "p": "10ml Tubular vial+Tray",
+   "r": "4400"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Tobraap-80mg",
+   "m": "Tobramycin 80mg/2ml Inj",
+   "p": "2ml vial",
+   "r": "155"
+  },
+  {
+   "c": "cardiac",
+   "b": "Torsexa-2ml",
+   "m": "Torsemide 10mg/ml Inj",
+   "p": "5X2ml Amp Tray Pack",
+   "r": "29"
+  },
+  {
+   "c": "vitamin",
+   "b": "Tracexa-3ml",
+   "m": "Trace Elements 3ml Inj",
+   "p": "3ml Amp in Catcher Pack",
+   "r": "460"
+  },
+  {
+   "c": "critical",
+   "b": "Tranexa-5ml",
+   "i": "photos/tranexa-5ml.webp",
+   "m": "Tranexamic Acid 500mg/5ml Inj",
+   "p": "5X5ml Amp Tray Pack",
+   "r": "68.2"
+  },
+  {
+   "c": "critical",
+   "b": "Triamexa-1ml",
+   "m": "Triamcinolone Acetonide 40mg/ml Inj",
+   "p": "1ml Vial in Monocarton",
+   "r": "105"
+  },
+  {
+   "c": "gynae",
+   "b": "Valbroxa-1ml",
+   "m": "Valethamate Bromide 8mg/ml Inj",
+   "p": "10X1ml Amp Tray Pack",
+   "r": "33.5"
+  },
+  {
+   "c": "neuro",
+   "b": "Valproxa-5ml",
+   "m": "Sodium Valproate 100mg/ml Inj",
+   "p": "5ml vial",
+   "r": "37.42"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Vanconik-1gm",
+   "m": "Vancomycin 1000mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "488.35"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Vanconik-500mg",
+   "m": "Vancomycin 500mg Inj",
+   "p": "20ml vial+wfi+Tray",
+   "r": "329.7"
+  },
+  {
+   "c": "critical",
+   "b": "Vasopexa-1ml",
+   "m": "Vasopressin 20 Units/ml Inj",
+   "p": "1ml Amp+Tray In Mono Carton",
+   "r": "277.8"
+  },
+  {
+   "c": "anaesthesia",
+   "b": "Vecurexa 1ml",
+   "i": "photos/vecurexa-1ml.webp",
+   "m": "Vecuronium Bromide 4mg/ml, 1ml Inj",
+   "p": "Vial",
+   "r": "73"
+  },
+  {
+   "c": "vitamin",
+   "b": "Vitpexa-B12",
+   "m": "Vitamin B Complex with Vitamin B12",
+   "p": "10X2ml Amp Tray Pack",
+   "r": "12"
+  },
+  {
+   "c": "antibiotic",
+   "b": "Vorinik-200mg",
+   "m": "Voriconazole 200mg Inj",
+   "p": "30ml Tubular vial+wfi+Tray+Insert",
+   "r": "4600"
+  },
+  {
+   "c": "antibiotic",
+   "b": "a-pexa-2ml",
+   "m": "Arteether 150mg/2ml Inj",
+   "p": "3x2ml Amp Tray Pack",
+   "r": "86.6"
+  }
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "actions": [],
+ "creation": "2026-12-07 23:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "banner_sb",
+  "banner_image",
+  "banner_eyebrow",
+  "banner_heading",
+  "banner_text",
+  "banner_primary_label",
+  "banner_secondary_label",
+  "lead_title",
+  "lead_subtitle",
+  "lead_requirements",
+  "value_sb",
+  "value_heading",
+  "value_text",
+  "browse_sb",
+  "browse_heading",
+  "browse_text",
+  "rate_heading",
+  "rate_text",
+  "strip_heading",
+  "strip_text",
+  "steps_sb",
+  "steps_heading",
+  "steps_text",
+  "reach_sb",
+  "reach_eyebrow",
+  "reach_heading",
+  "reach_text",
+  "domestic_heading",
+  "domestic_text",
+  "export_heading",
+  "export_text",
+  "export_docs",
+  "forces_sb",
+  "forces_heading",
+  "forces_text",
+  "forces_note",
+  "plant_sb",
+  "plant_image",
+  "plant_heading",
+  "plant_text",
+  "plant_subheading",
+  "partners_sb",
+  "partners_heading",
+  "partners_text",
+  "articles_sb",
+  "articles_heading",
+  "articles_text",
+  "certs_sb",
+  "certs_heading",
+  "certs_text",
+  "pages_sb",
+  "products_image",
+  "products_heading",
+  "products_text",
+  "team_image",
+  "team_heading",
+  "team_text",
+  "careers_image",
+  "careers_heading",
+  "careers_text",
+  "contact_heading",
+  "contact_text",
+  "footer_sb",
+  "footer_image",
+  "footer_heading",
+  "footer_text",
+  "footer_primary_label",
+  "footer_secondary_label",
+  "footer_message"
+ ],
+ "fields": [
+  {
+   "fieldname": "banner_sb",
+   "label": "Home banner",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "banner_image",
+   "label": "Banner image",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "banner_eyebrow",
+   "label": "Eyebrow",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "banner_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "banner_text",
+   "label": "Text",
+   "fieldtype": "Small Text",
+   "description": "May use {products}, {categories}, {city}"
+  },
+  {
+   "fieldname": "banner_primary_label",
+   "label": "Primary button",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "banner_secondary_label",
+   "label": "Secondary button",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "lead_title",
+   "label": "Lead box title",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "lead_subtitle",
+   "label": "Lead box subtitle",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "lead_requirements",
+   "label": "Requirement options",
+   "fieldtype": "Small Text",
+   "description": "One per line"
+  },
+  {
+   "fieldname": "value_sb",
+   "label": "Value block",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "value_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "value_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "browse_sb",
+   "label": "Browse and rate list",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "browse_heading",
+   "label": "Browse heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "browse_text",
+   "label": "Browse text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "rate_heading",
+   "label": "Rate list heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "rate_text",
+   "label": "Rate list text",
+   "fieldtype": "Small Text",
+   "description": "May use {products}"
+  },
+  {
+   "fieldname": "strip_heading",
+   "label": "Photo strip heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "strip_text",
+   "label": "Photo strip text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "steps_sb",
+   "label": "How a batch is made",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "steps_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "steps_text",
+   "label": "Text",
+   "fieldtype": "Small Text",
+   "description": "May use {city}"
+  },
+  {
+   "fieldname": "reach_sb",
+   "label": "Where we supply",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reach_eyebrow",
+   "label": "Eyebrow",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reach_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reach_text",
+   "label": "Text",
+   "fieldtype": "Small Text",
+   "description": "May use {city}"
+  },
+  {
+   "fieldname": "domestic_heading",
+   "label": "Domestic heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domestic_text",
+   "label": "Domestic text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "export_heading",
+   "label": "Export heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "export_text",
+   "label": "Export text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "export_docs",
+   "label": "Export documentation note",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "forces_sb",
+   "label": "Armed forces",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "forces_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "forces_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "forces_note",
+   "label": "Note",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "plant_sb",
+   "label": "Plant",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "plant_image",
+   "label": "Plant image",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "plant_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "plant_text",
+   "label": "Text",
+   "fieldtype": "Small Text",
+   "description": "May use {city}"
+  },
+  {
+   "fieldname": "plant_subheading",
+   "label": "Sub-heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "partners_sb",
+   "label": "Who we supply",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "partners_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "partners_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "articles_sb",
+   "label": "Updates and guides",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "articles_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "articles_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "certs_sb",
+   "label": "Certifications",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "certs_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "certs_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "pages_sb",
+   "label": "Inner pages",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "products_image",
+   "label": "Products banner",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "products_heading",
+   "label": "Products heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "products_text",
+   "label": "Products text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "team_image",
+   "label": "Team banner",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "team_heading",
+   "label": "Team heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "team_text",
+   "label": "Team text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "careers_image",
+   "label": "Careers banner",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "careers_heading",
+   "label": "Careers heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "careers_text",
+   "label": "Careers text",
+   "fieldtype": "Small Text",
+   "description": "May use {city}"
+  },
+  {
+   "fieldname": "contact_heading",
+   "label": "Contact heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "contact_text",
+   "label": "Contact text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "footer_sb",
+   "label": "Footer banner",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "footer_image",
+   "label": "Footer banner image",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "footer_heading",
+   "label": "Heading",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "footer_text",
+   "label": "Text",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "footer_primary_label",
+   "label": "Primary button",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "footer_secondary_label",
+   "label": "Secondary button",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "footer_message",
+   "label": "WhatsApp message",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-07 23:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Appexa",
+ "name": "Website Content",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "issingle": 1
+}
